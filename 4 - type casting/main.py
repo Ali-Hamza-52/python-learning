@@ -1,0 +1,1 @@
+# Type casting is the process of converting a value from one type to another. In Python, you can use built-in functions to perform type casting.
